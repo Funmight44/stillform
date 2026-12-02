@@ -29,6 +29,7 @@ body {
   font-family: var(--sans);
   font-size: 15px;
   line-height: 1.65;
+   padding-top: 82px;
 }
 
 a {
@@ -47,10 +48,13 @@ button {
 
 .site-header {
   height: 82px;
+  width: 100%;
   border-bottom: 1px solid rgba(63, 81, 52, .09);
   background: var(--ivory);
-  position: relative;
-  z-index: 5;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
 }
 
 .nav {
@@ -697,10 +701,19 @@ h2 em {
     width: calc(100% - 40px);
   }
 
+  
   .site-header {
-    height: 68px;
-  }
+  height: 68px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
 
+body {
+  padding-top: 68px;
+}
   .menu-toggle {
     display: flex;
     width: 42px;
@@ -743,6 +756,7 @@ h2 em {
     align-items: stretch;
     gap: 0;
   }
+  
 
   .nav-links.is-open {
     display: flex;
